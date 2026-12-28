@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IncidentDeck · Alert triage and incident response</title>
+  <meta name="description" content="Incident response console for technical support teams: alert deduplication and correlation, explainable severity, runbooks, a public status page and blameless post-mortems.">
+  <meta name="theme-color" content="#07090b">
+  <meta property="og:title" content="IncidentDeck · Alert triage and incident response">
+  <meta property="og:description" content="From hundreds of raw alerts to a handful of incidents: explainable severity, runbooks, public updates and post-mortems. Zero dependencies.">
+  <meta property="og:image" content="https://timtou15.github.io/incident-deck/docs/screenshots/deck.png">
+  <meta property="og:type" content="website">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/app.css">
+  <script src="src/theme-init.js"></script>
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <div id="app"><p class="boot">Connecting to the deck<span class="boot__cursor"></span></p><noscript>IncidentDeck needs JavaScript.</noscript></div>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+  <div id="tip" class="tip" role="presentation" hidden></div>
+  <dialog id="dialog"></dialog>
+</body>
+</html>

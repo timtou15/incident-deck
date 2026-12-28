@@ -1,0 +1,84 @@
+/* IncidentDeck tokens: a network operations wall screen.
+   Dark first. Green, amber and red always mean healthy, degraded and down.
+   Reasons for every value are in docs/DESIGN.md. */
+@font-face { font-family: 'Archivo'; src: url('../assets/fonts/archivo-var.woff2') format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('../assets/fonts/jetbrains-mono-var.woff2') format('woff2'); font-weight: 100 800; font-display: swap; }
+
+:root {
+  /* Type: condensed sans for words, monospace for anything a machine said. */
+  --sans: 'Archivo', 'Arial Narrow', 'Roboto Condensed', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  --narrow: 78%;
+  --body-width: 90%;
+  --t-xs: 0.75rem;
+  --t-sm: 0.8125rem;
+  --t-md: 0.9375rem;
+  --t-lg: 1.125rem;
+  --t-xl: 1.625rem;
+  --t-2xl: 2.25rem;
+  --t-hero: clamp(2.35rem, 1.2rem + 3.7vw, 4.1rem);
+
+  /* Space: 4 px base. Panels touch closely, like screens on a wall. */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 40px;
+  --gap: 10px;
+  --radius: 3px;
+  --page: 1560px;
+  --term-h: 46px;
+
+  --fast: 120ms;
+  --slow: 420ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+:root, :root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #07090b;
+  --panel: #0c1110;
+  --raised: #121917;
+  --line: #1c2622;
+  --line-2: #33423c;
+  --ink: #e7efeb;
+  --ink-2: #aab9b2;
+  --ink-3: #7f9088;
+  --ok: #3fe08a;
+  --warn: #ffb224;
+  --crit: #ff5c6c;
+  --crit-wash: #251013;
+  --warn-wash: #211a0c;
+  --ok-wash: #0c1d15;
+  --main-bg: #e7efeb;
+  --main-ink: #07090b;
+  --led-off: #18211e;
+  --focus: #e7efeb;
+  --city-block: #2c3934;
+  --city-ground: #121a17;
+  --city-line: #6d8379;
+  --scrim: #000000b3;
+}
+
+/* Light: the same room with the lights on. Cool grey paper, deeper status colours. */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #e6eae7;
+  --panel: #f8faf8;
+  --raised: #eef2ef;
+  --line: #d2d9d5;
+  --line-2: #9fada6;
+  --ink: #0f1613;
+  --ink-2: #3d4a44;
+  --ink-3: #5a6861;
+  --ok: #0b7544;
+  --warn: #8c5600;
+  --crit: #c01f37;
+  --crit-wash: #fbe6e8;
+  --warn-wash: #f8eeda;
+  --ok-wash: #dff1e6;
+  --main-bg: #0f1613;
+  --main-ink: #f8faf8;
+  --led-off: #dde3df;
+  --focus: #0f1613;
+  --city-block: #c3cec8;
+  --city-ground: #dbe2de;
+  --city-line: #72827a;
+  --scrim: #0f161366;
+}
