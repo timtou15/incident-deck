@@ -1,0 +1,12 @@
+.ds { max-width: 1120px; padding: var(--s5); }
+.ds > header { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--s6); }
+.ds h1 { font-size: var(--t-hero); font-weight: 700; font-stretch: 70%; line-height: 1; }
+.ds__lead { font-size: var(--t-lg); color: var(--ink-2); max-width: 62ch; margin: var(--s4) 0 var(--s6); }
+.ds section { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: var(--s5); padding: var(--s5) 0; border-top: 1px solid var(--line); }
+.ds section > div:first-child p { color: var(--ink-3); font-size: var(--t-sm); margin-top: var(--s2); }
+.ds__swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3); }
+.ds__chip { height: 56px; border: 1px solid var(--line-2); margin-bottom: 6px; }
+.ds__swatches b, .ds__swatches span { display: block; font: 500 var(--t-xs)/1.5 var(--mono); font-stretch: normal; } .ds__swatches span { color: var(--ink-3); }
+.ds .city { height: 400px; }
+.ds__col { display: grid; gap: var(--s4); }
+@media (max-width: 760px) { .ds { padding: var(--s4); } .ds section { grid-template-columns: minmax(0, 1fr); } .ds .city { padding-top: 0; } }
