@@ -1,0 +1,20 @@
+{
+  "name": "incident-deck",
+  "version": "1.0.0",
+  "description": "Incident response console for technical support: alert deduplication and correlation, explainable severity, runbooks, public status page and blameless post-mortems.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Luiz Carlos Gomes Cabral",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test \"tests/*.test.js\"",
+    "test:coverage": "node --test --experimental-test-coverage \"tests/*.test.js\"",
+    "check": "node scripts/check.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": ["incident-response", "observability", "alerting", "technical-support", "sre", "status-page", "postmortem", "vanilla-js"]
+}
